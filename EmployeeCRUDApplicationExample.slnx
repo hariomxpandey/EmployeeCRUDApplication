@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="EmployeeComponent/EmployeeComponent.csproj" />
+  <Project Path="EmployeeCRUDApplicationExample/EmployeeCRUDApplicationExample.csproj" />
+</Solution>
